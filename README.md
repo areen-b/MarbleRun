@@ -6,7 +6,7 @@
 
 ![Levels](https://img.shields.io/badge/levels-1-8a9a83?style=for-the-badge&labelColor=4a5346)
 ![Controls](https://img.shields.io/badge/controls-mouse-c9a26b?style=for-the-badge&labelColor=4a5346)
-![Made with](https://img.shields.io/badge/made_with-GameDev.tv-8b5a2b?style=for-the-badge&labelColor=4a5346)
+![Made with](https://img.shields.io/badge/made_with-UE5-8b5a2b?style=for-the-badge&labelColor=4a5346)
 
 <img src="images/maze.png" width="45%" alt="A wooden ball in a walled stone maze, with sandstone pillars joined by glowing cream laser walls and a square hole in the far right corner">
 
